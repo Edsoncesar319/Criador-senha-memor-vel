@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criador de Senhas Memoráveis</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="wrapper">
+    <div class="container">
+        <div class="header">
+            <div class="icon">🔐</div>
+            <h1>Criador de Senhas Memoráveis</h1>
+            <p class="subtitle">Senhas semânticas e fáceis de lembrar</p>
+        </div>
+        
+        <!-- Área onde a senha gerada será exibida -->
+        <div class="password-section">
+            <div id="password" class="password-box">
+                <span class="placeholder">Clique em gerar uma senha!</span>
+            </div>
+            <button id="copy-btn" class="copy-btn" onclick="copiarSenha()" title="Copiar senha">
+                <span class="copy-icon">📋</span>
+                <span class="copy-text">Copiar</span>
+            </button>
+        </div>
+        
+        <div class="buttons-section">
+            <div class="buttons">
+                <button onclick="gerarSenha(8)" class="btn btn-short">
+                    <span class="btn-icon">🔑</span>
+                    <span>Curta (8)</span>
+                </button>
+                <button onclick="gerarSenha(16)" class="btn btn-medium">
+                    <span class="btn-icon">🔐</span>
+                    <span>Média (16)</span>
+                </button>
+                <button onclick="gerarSenha(24)" class="btn btn-long">
+                    <span class="btn-icon">🛡️</span>
+                    <span>Longa (24)</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
